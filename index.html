@@ -38,7 +38,7 @@
 }
 
 /* =====================================================
-   NOVA TELA DE ENTRADA
+   NUEVA PANTALLA DE ENTRADA
    ===================================================== */
 
 #xatspace-app #landing-page {
@@ -112,7 +112,7 @@
 }
 
 /* =====================================================
-   CONTEÚDO PRINCIPAL
+   CONTENIDO PRINCIPAL
    ===================================================== */
 
 #xatspace-app .main-wrapper {
@@ -130,7 +130,7 @@
     transform: translateY(0);
 }
 
-/* Cabeçalho */
+/* Encabezado */
 
 #xatspace-app .topline {
     display: flex;
@@ -149,7 +149,7 @@
 }
 
 /* =====================================================
-   ESTRUTURA NOVA
+   NUEVA ESTRUCTURA
    ===================================================== */
 
 #xatspace-app .profile-shell {
@@ -161,7 +161,7 @@
     box-shadow: 0 25px 80px rgba(0,0,0,.65);
 }
 
-/* Lateral */
+/* Panel lateral */
 
 #xatspace-app .side-panel {
     position: relative;
@@ -226,7 +226,7 @@
 }
 
 /* =====================================================
-   PAINEL PRINCIPAL
+   PANEL PRINCIPAL
    ===================================================== */
 
 #xatspace-app .main-panel {
@@ -267,7 +267,7 @@
 }
 
 /* =====================================================
-   MENU
+   MENÚ
    ===================================================== */
 
 #xatspace-app .nav-tabs {
@@ -299,7 +299,7 @@
     background: linear-gradient(120deg,#a17c2a,#efd477);
 }
 
-/* Conteúdo das abas */
+/* Contenido de las pestañas */
 
 #xatspace-app .content-pane {
     display: none;
@@ -338,7 +338,7 @@
 }
 
 /* =====================================================
-   GALERIA
+   GALERÍA
    ===================================================== */
 
 #xatspace-app .gallery-grid {
@@ -428,7 +428,7 @@
     line-height: 1.5;
 }
 
-/* Rodapé */
+/* Pie de página */
 
 #xatspace-app .footer-card {
     margin-top: 25px;
@@ -469,7 +469,7 @@
     object-fit: contain;
 }
 
-/* Aviso de segurança */
+/* Aviso de seguridad */
 
 #xatspace-app #sec-msg {
     position: fixed;
@@ -492,7 +492,7 @@
 }
 
 /* =====================================================
-   ANIMAÇÕES
+   ANIMACIONES
    ===================================================== */
 
 @keyframes xsFloat {
@@ -511,7 +511,7 @@
 }
 
 /* =====================================================
-   RESPONSIVIDADE
+   DISEÑO RESPONSIVO
    ===================================================== */
 
 @media (max-width: 720px) {
@@ -579,7 +579,7 @@
     <div class="xs-background"></div>
     <div class="xs-shade"></div>
 
-    <!-- TELA DE ENTRADA -->
+    <!-- PANTALLA DE ENTRADA -->
 
     <div id="landing-page">
         <div class="landing-content">
@@ -600,13 +600,13 @@
     <main class="main-wrapper" id="main-content">
 
         <div class="topline">
-            <span>XATSPACE / PERSONAL PROFILE</span>
+            <span>XATSPACE / PERFIL PERSONAL</span>
             <span>© 2026</span>
         </div>
 
         <div class="profile-shell">
 
-            <!-- LATERAL -->
+            <!-- PANEL LATERAL -->
 
             <aside class="side-panel">
 
@@ -624,7 +624,7 @@
 
             </aside>
 
-            <!-- CONTEÚDO -->
+            <!-- CONTENIDO -->
 
             <section class="main-panel">
 
@@ -632,19 +632,19 @@
 
                     <div>
                         <span class="eyebrow">Bienvenido a mi espacio</span>
-                        <h2>Meu Perfil</h2>
+                        <h2>Mi perfil</h2>
                     </div>
 
                     <span class="heading-mark">✦</span>
 
                 </div>
 
-                <!-- MENU -->
+                <!-- MENÚ -->
 
-                <nav class="nav-tabs" aria-label="Navegação do perfil">
+                <nav class="nav-tabs" aria-label="Navegación del perfil">
 
                     <button type="button" class="tab-btn active" data-tab="tab-inicio">
-                        Início
+                        Inicio
                     </button>
 
                     <button type="button" class="tab-btn" data-tab="tab-perfil">
@@ -661,16 +661,16 @@
 
                 </nav>
 
-                <!-- INÍCIO -->
+                <!-- INICIO -->
 
                 <div id="tab-inicio" class="content-pane active-pane">
 
                     <div class="info-card">
 
-                        <h3>Sobre o Projeto</h3>
+                        <h3>Sobre el proyecto</h3>
 
                         <p>
-                            Bienvenido a mi Xatspace, aquí sabrás un poco sobre mí
+                            Bienvenido a mi Xatspace. Aquí conocerás un poco más sobre mí.
                         </p>
 
                     </div>
@@ -683,7 +683,7 @@
 
                     <div class="info-card">
 
-                        <h3>Dados Pessoais</h3>
+                        <h3>Datos personales</h3>
 
                         <p>
                             <b>🌍 País:</b> España
@@ -701,48 +701,48 @@
 
                 </div>
 
-                <!-- GALERIA -->
+                <!-- GALERÍA -->
 
                 <div id="tab-galeria" class="content-pane">
 
                     <div class="info-card">
 
-                        <h3>Minha Galeria</h3>
+                        <h3>Mi galería</h3>
 
                         <div class="gallery-grid">
 
                             <button type="button"
                                 class="gal-thumb"
                                 data-image="https://i.imgur.com/LSZOs8Q.jpeg"
-                                aria-label="Abrir imagem 1"
+                                aria-label="Abrir imagen 1"
                                 style="background-image:url('https://i.imgur.com/LSZOs8Q.jpeg')">
                             </button>
 
                             <button type="button"
                                 class="gal-thumb"
                                 data-image="https://i.imgur.com/BGULIuI.jpeg"
-                                aria-label="Abrir imagem 2"
+                                aria-label="Abrir imagen 2"
                                 style="background-image:url('https://i.imgur.com/BGULIuI.jpeg')">
                             </button>
 
                             <button type="button"
                                 class="gal-thumb"
                                 data-image="https://i.imgur.com/HCn75BA.jpeg"
-                                aria-label="Abrir imagem 3"
+                                aria-label="Abrir imagen 3"
                                 style="background-image:url('https://i.imgur.com/HCn75BA.jpeg')">
                             </button>
 
                             <button type="button"
                                 class="gal-thumb"
                                 data-image="https://i.imgur.com/QvXRzEF.jpeg"
-                                aria-label="Abrir imagem 4"
+                                aria-label="Abrir imagen 4"
                                 style="background-image:url('https://i.imgur.com/QvXRzEF.jpeg')">
                             </button>
 
                             <button type="button"
                                 class="gal-thumb"
                                 data-image="https://i.imgur.com/0h6IQIZ.jpeg"
-                                aria-label="Abrir imagem 5"
+                                aria-label="Abrir imagen 5"
                                 style="background-image:url('https://i.imgur.com/0h6IQIZ.jpeg')">
                             </button>
 
@@ -756,10 +756,10 @@
 
                 <div id="player-section">
 
-                    <h3 class="player-title">Music Player</h3>
+                    <h3 class="player-title">Reproductor de música</h3>
 
                     <span id="track-title">
-                        Selecione o player para iniciar
+                        Selecciona el reproductor para comenzar
                     </span>
 
                     <audio id="player-core" preload="none"></audio>
@@ -767,27 +767,27 @@
                     <div class="player-controls">
 
                         <button type="button" class="vol-btn" data-volume="0">
-                            VOL 0%
+                            VOLUMEN 0%
                         </button>
 
                         <button type="button" class="vol-btn" data-volume="0.5">
-                            VOL 50%
+                            VOLUMEN 50%
                         </button>
 
                         <button type="button" class="vol-btn" data-volume="1">
-                            VOL 100%
+                            VOLUMEN 100%
                         </button>
 
                     </div>
 
                     <div class="player-note" id="player-note">
-                        A reprodução pode depender das permissões de áudio do navegador.
+                        La reproducción puede depender de los permisos de audio del navegador.
                     </div>
 
                 </div>
 
                 <div class="footer-card">
-                    XATSPACE SECURITY &nbsp; • &nbsp; © 2026
+                    SEGURIDAD XATSPACE &nbsp; • &nbsp; © 2026
                 </div>
 
             </section>
@@ -796,7 +796,7 @@
 
     </main>
 
-    <!-- ZOOM DAS IMAGENS -->
+    <!-- ZOOM DE LAS IMÁGENES -->
 
     <div id="zoom-overlay" aria-hidden="true">
 
@@ -804,10 +804,10 @@
 
     </div>
 
-    <!-- AVISO DE SEGURANÇA -->
+    <!-- AVISO DE SEGURIDAD -->
 
     <div id="sec-msg">
-        Copyright - Acesso Proibido
+        Copyright - Acceso prohibido
     </div>
 
 </div>
@@ -837,7 +837,7 @@
         var zoomOverlay = root.querySelector("#zoom-overlay");
         var zoomImg = root.querySelector("#zoom-img");
 
-        /* PLAYLIST */
+        /* LISTA DE REPRODUCCIÓN */
 
         var playlist = [
 
@@ -881,7 +881,7 @@
             enterButton.addEventListener("click", startExperience);
         }
 
-        /* NAVEGAÇÃO */
+        /* NAVEGACIÓN */
 
         function openTab(id, button) {
 
@@ -919,7 +919,7 @@
 
             audio.src = playlist[index].url;
 
-            title.textContent = "Tocando: " + playlist[index].name;
+            title.textContent = "Reproduciendo: " + playlist[index].name;
 
             var playPromise = audio.play();
 
@@ -928,7 +928,7 @@
                 playPromise.catch(function () {
 
                     note.textContent =
-                        "Não foi possível reproduzir automaticamente. Verifique o link ou tente novamente.";
+                        "No se pudo reproducir automáticamente. Verifica el enlace o inténtalo de nuevo.";
 
                 });
 
@@ -953,7 +953,7 @@
 
                         if (promise && promise.catch) {
                             promise.catch(function () {
-                                note.textContent = "Não foi possível iniciar a reprodução.";
+                                note.textContent = "No se pudo iniciar la reproducción.";
                             });
                         }
                     }
@@ -966,7 +966,7 @@
 
         }
 
-        /* VOLUME */
+        /* VOLUMEN */
 
         root.querySelectorAll(".vol-btn[data-volume]").forEach(function (button) {
 
@@ -978,7 +978,7 @@
 
         });
 
-        /* PRÓXIMA MÚSICA AUTOMÁTICA */
+        /* SIGUIENTE CANCIÓN AUTOMÁTICAMENTE */
 
         audio.addEventListener("ended", function () {
 
@@ -988,7 +988,7 @@
 
         });
 
-        /* GALERIA */
+        /* GALERÍA */
 
         root.querySelectorAll(".gal-thumb[data-image]").forEach(function (button) {
 
@@ -1022,7 +1022,7 @@
 
         zoomOverlay.addEventListener("click", closeZoom);
 
-        /* SEGURANÇA */
+        /* SEGURIDAD */
 
         function showSecurityMessage() {
 
@@ -1036,7 +1036,7 @@
 
         }
 
-        /* BLOQUEIO DO CTRL + U */
+        /* BLOQUEO DE CTRL + U */
 
         document.addEventListener("keydown", function (event) {
 
@@ -1056,7 +1056,7 @@
 
         }, true);
 
-        /* BLOQUEIO DO BOTÃO DIREITO */
+        /* BLOQUEO DEL BOTÓN DERECHO */
 
         document.addEventListener("contextmenu", function (event) {
 
@@ -1070,7 +1070,7 @@
 
         }, true);
 
-        /* BLOQUEIO DE SELEÇÃO E ARRASTAMENTO */
+        /* BLOQUEO DE SELECCIÓN Y ARRASTRE */
 
         document.addEventListener("selectstart", function (event) {
 
@@ -1102,3 +1102,7 @@
 
 })();
 </script>
+À medida que esta conversa fica mais longa, o ChatGPT pode esquecer detalhes das mensagens anteriores no chat. Faça upgrade para ter mais contexto em todas as conversas.
+
+
+
